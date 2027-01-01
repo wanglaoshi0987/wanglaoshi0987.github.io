@@ -3,83 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- 修改这里：浏览器标签页上显示的标题 -->
-  <title>王老师 · 个人教学主页</title>
-  <meta name="description" content="王老师个人教学主页：课程介绍、教学成果与联系方式">
+  <title>王老师 · 心理健康教学主页</title>
+  <meta name="description" content="王老师（中级心理治疗师）个人教学主页：主讲焦点解决短期治疗 SFBT、情绪困扰的正念干预 MIED，并带领 MIED 课程。">
   <style>
     :root{
       --blue:#1d4ed8; --blue-dark:#1e3a8a; --blue-light:#eff6ff;
       --ink:#1e293b; --muted:#64748b; --line:#dbeafe; --white:#ffffff;
-      --shadow:0 10px 30px rgba(30,58,138,.08);
+      --shadow:0 10px 30px rgba(30,58,138,.07);
     }
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth}
-    body{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#f8fbff 0%,#ffffff 45%);line-height:1.75}
+    body{font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#f8fbff 0%,#ffffff 45%);line-height:1.8}
     a{color:inherit;text-decoration:none}
     .container{width:min(1080px,92%);margin:auto}
 
-    /* 顶部导航 */
-    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-    .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-    .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--blue-dark)}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--blue-dark);white-space:nowrap}
     .brand .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--blue),#38bdf8);color:#fff;display:grid;place-items:center;font-size:16px}
-    .nav-links{display:flex;gap:26px;font-size:15px;color:var(--muted)}
+    .nav-links{display:flex;gap:24px;font-size:15px;color:var(--muted);flex-wrap:wrap}
     .nav-links a:hover{color:var(--blue)}
-    @media(max-width:640px){.nav-links{gap:14px;font-size:13px}}
+    @media(max-width:700px){.nav-links{gap:12px;font-size:13px}.brand{font-size:15px}}
 
-    /* 首屏 */
-    .hero{padding:88px 0 76px;display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:center}
-    @media(max-width:820px){.hero{grid-template-columns:1fr;padding:56px 0 48px;text-align:center}}
+    .hero{padding:88px 0 72px;display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:center}
+    @media(max-width:820px){.hero{grid-template-columns:1fr;padding:52px 0 44px}}
     .badge{display:inline-block;padding:5px 14px;border-radius:999px;background:var(--blue-light);color:var(--blue);font-size:13px;font-weight:600;border:1px solid var(--line)}
     h1{font-size:clamp(34px,5vw,54px);line-height:1.25;margin:18px 0 16px;letter-spacing:-.02em}
     h1 span{color:var(--blue)}
-    .lead{font-size:18px;color:var(--muted);max-width:560px}
-    @media(max-width:820px){.lead{margin:auto}}
+    .lead{font-size:17px;color:var(--muted);max-width:590px}
     .actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
-    @media(max-width:820px){.actions{justify-content:center}}
     .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:10px;font-weight:600;font-size:15px;transition:.2s}
     .btn-primary{background:var(--blue);color:#fff;box-shadow:0 6px 16px rgba(29,78,216,.25)}
     .btn-primary:hover{background:var(--blue-dark);transform:translateY(-2px)}
     .btn-ghost{background:#fff;color:var(--blue-dark);border:1px solid var(--line)}
     .btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
-    .avatar-card{width:240px;height:240px;margin:auto;border-radius:28px;background:linear-gradient(145deg,#dbeafe,#eff6ff);border:1px solid var(--line);box-shadow:var(--shadow);display:grid;place-items:center;position:relative}
-    .avatar-card .initial{font-size:78px;font-weight:800;color:var(--blue);opacity:.9}
-    .avatar-card::after{content:"欢迎来到我的教学空间";position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;border:1px solid var(--line);padding:6px 16px;border-radius:999px;font-size:12px;color:var(--muted);box-shadow:var(--shadow)}
+    .profile-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow)}
+    .profile-card h3{font-size:15px;color:var(--blue);letter-spacing:.06em;margin-bottom:16px}
+    .profile-row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #eef4ff;font-size:14px}
+    .profile-row:last-child{border-bottom:none}
+    .profile-row span:first-child{color:var(--muted);white-space:nowrap}
+    .profile-row span:last-child{font-weight:600;text-align:right;color:var(--blue-dark)}
 
-    /* 通用区块 */
-    section{padding:72px 0}
+    section{padding:70px 0}
     .section-head{margin-bottom:34px}
     .section-head .eyebrow{font-size:13px;font-weight:700;color:var(--blue);letter-spacing:.08em}
     .section-head h2{font-size:30px;margin-top:6px;color:var(--blue-dark)}
     .section-head p{color:var(--muted);margin-top:8px;font-size:15px}
-    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-    @media(max-width:820px){.grid-3{grid-template-columns:1fr}}
-    .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:var(--shadow);transition:.2s}
-    .card:hover{transform:translateY(-4px);border-color:#93c5fd}
-    .card .icon{width:44px;height:44px;border-radius:12px;background:var(--blue-light);color:var(--blue);display:grid;place-items:center;font-size:20px;margin-bottom:16px}
-    .card h3{font-size:18px;margin-bottom:8px;color:var(--blue-dark)}
-    .card p{color:var(--muted);font-size:14px}
-    .tag{display:inline-block;margin:10px 6px 0 0;padding:3px 10px;border-radius:6px;background:var(--blue-light);color:var(--blue);font-size:12px}
+    .tint{background:#f8fbff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 
-    /* 关于我 */
-    .about{background:#f8fbff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-    .about-box{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
-    @media(max-width:820px){.about-box{grid-template-columns:1fr}}
-    .about-box p{color:var(--muted);margin-bottom:14px}
-    .facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+    .pill{padding:5px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--blue-dark);font-size:13px}
+
+    .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+    @media(max-width:760px){.facts{grid-template-columns:1fr 1fr}}
     .fact{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
-    .fact strong{display:block;font-size:22px;color:var(--blue)}
+    .fact strong{display:block;font-size:19px;color:var(--blue);line-height:1.4}
     .fact span{font-size:13px;color:var(--muted)}
 
-    /* 通知 / 联系 */
-    .news{list-style:none}
-    .news li{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
-    .news li time{color:var(--blue);font-weight:600;white-space:nowrap;font-size:14px}
-    .news li span{color:var(--muted)}
+    .course-banner{background:linear-gradient(135deg,#eff6ff,#ffffff);border:1px solid var(--line);border-radius:18px;padding:30px 32px;margin-bottom:28px}
+    .course-banner .role{display:inline-block;padding:4px 12px;border-radius:6px;background:var(--blue);color:#fff;font-size:12px;font-weight:600;letter-spacing:.04em;margin-bottom:12px}
+    .course-banner h3{font-size:24px;color:var(--blue-dark);margin-bottom:10px}
+    .course-banner p{font-size:16px;color:var(--ink);max-width:820px}
+
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    @media(max-width:820px){.grid-2,.grid-3{grid-template-columns:1fr}}
+    .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+    .card h4{font-size:17px;color:var(--blue-dark);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+    .card h4 .dot{width:8px;height:8px;border-radius:50%;background:var(--blue);flex:none}
+    .card p{color:var(--muted);font-size:14px;margin-bottom:10px}
+    .card ul{list-style:none;margin:0}
+    .card li{position:relative;padding:7px 0 7px 18px;color:var(--muted);font-size:14px;border-bottom:1px dashed #eaf1ff}
+    .card li:last-child{border-bottom:none}
+    .card li::before{content:"";position:absolute;left:2px;top:16px;width:6px;height:6px;border-radius:50%;background:#93c5fd}
+    .card li b{color:var(--ink);font-weight:600}
+
     .contact{background:linear-gradient(135deg,var(--blue-dark),var(--blue));color:#fff;border-radius:22px;padding:44px;text-align:center;box-shadow:var(--shadow)}
     .contact h2{font-size:28px;margin-bottom:10px}
-    .contact p{opacity:.85;margin-bottom:24px}
-    .contact .btn{background:#fff;color:var(--blue-dark)}
+    .contact p{opacity:.9;margin-bottom:22px;font-size:15px}
+    .contact .email{font-size:20px;font-weight:600;letter-spacing:.02em;word-break:break-all}
+    .contact .btn{background:#fff;color:var(--blue-dark);margin-top:22px}
     .contact .btn:hover{background:var(--blue-light)}
 
     footer{padding:32px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:13px}
@@ -90,110 +93,217 @@
 
   <header>
     <div class="container nav">
-      <!-- 修改这里：左上角显示的名字 -->
       <a class="brand" href="#top"><span class="mark">王</span><span>王老师的教学空间</span></a>
       <nav class="nav-links">
         <a href="#about">关于我</a>
-        <a href="#courses">任教课程</a>
-        <a href="#news">教学动态</a>
+        <a href="#credentials">资质与受训</a>
+        <a href="#sfbt">SFBT</a>
+        <a href="#mied">MIED</a>
         <a href="#contact">联系我</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <!-- 首屏：修改姓名与简介 -->
     <div class="container hero">
       <div>
-        <span class="badge">个人教学主页 · 欢迎来访</span>
+        <span class="badge">中级心理治疗师 · 心理健康教学与实务</span>
         <h1>你好，我是<span>王老师</span></h1>
-        <p class="lead">专注课堂教学与人才培养，在这里分享课程资料、教学安排与学习建议。愿每一位同学都能学有所获、稳步成长。</p>
+        <p class="lead">中级心理治疗师。主讲焦点解决短期治疗（SFBT）与情绪困扰的正念干预（MIED），并带领 MIED 团体课程。面向学生、心理教师、咨询师与社会学员，把可练习、可落地的方法带进课堂与真实情境。</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#courses">查看课程 →</a>
+          <a class="btn btn-primary" href="#sfbt">了解主讲课程 →</a>
           <a class="btn btn-ghost" href="#contact">联系我</a>
         </div>
       </div>
-      <div class="avatar-card"><div class="initial">王</div></div>
+      <aside class="profile-card">
+        <h3>专业名片</h3>
+        <div class="profile-row"><span>职称</span><span>中级心理治疗师</span></div>
+        <div class="profile-row"><span>主讲课程</span><span>SFBT · MIED</span></div>
+        <div class="profile-row"><span>带领课程</span><span>MIED</span></div>
+        <div class="profile-row"><span>授课对象</span><span>学生 / 心理教师 / 咨询师 / 社会学员</span></div>
+      </aside>
     </div>
 
-    <!-- 关于我 -->
-    <section id="about" class="about">
-      <div class="container about-box">
-        <div>
-          <div class="section-head">
-            <div class="eyebrow">ABOUT ME</div>
-            <h2>关于我</h2>
+    <section id="about" class="tint">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">ABOUT ME</div>
+          <h2>关于我</h2>
+          <p>以具体、可操作的练习为落点，陪学习者在真实场景里把方法用出来</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h4><span class="dot"></span>教学取向</h4>
+            <p>我的教学围绕两条相互呼应的路径展开：焦点解决短期治疗（SFBT）帮助学习者看见资源、例外与已经发生的改变；情绪困扰的正念干预（MIED）帮助学习者觉察并容纳情绪，重新投入生活。</p>
+            <p>两者都落在「具体行动」上：教学的重心，是让每一次练习之后都能带走一个可重复、可验证的小步骤。</p>
           </div>
-          <!-- 修改这里：自我介绍 -->
-          <p>这里可以填写您的自我介绍：任教学科、教龄、研究方向、教学理念等。例如：多年从事一线教学，注重把理论知识与真实案例结合，帮助学生建立扎实的专业基础。</p>
-          <p>本页内容均为示例占位，您可以随时告诉我想改成的文字，我来帮您更新并同步到网站。</p>
+          <div class="card">
+            <h4><span class="dot"></span>授课对象与形式</h4>
+            <p>课程面向在校学生、心理教师、心理咨询师与社会学员，按对象调整案例深度与练习密度：学生场景侧重日常困扰与人际应对，专业学习者侧重会谈技术、案例概念化与带领实务。</p>
+            <div class="pills">
+              <span class="pill">在校学生</span>
+              <span class="pill">心理教师</span>
+              <span class="pill">心理咨询师</span>
+              <span class="pill">社会学员</span>
+            </div>
+          </div>
         </div>
         <div class="facts">
-          <div class="fact"><strong>3 门</strong><span>示例课程数量（可改）</span></div>
-          <div class="fact"><strong>持续更新</strong><span>教学资料与通知</span></div>
-          <div class="fact"><strong>开放共享</strong><span>课程资源与学习建议</span></div>
-          <div class="fact"><strong>欢迎交流</strong><span>教研与合作</span></div>
+          <div class="fact"><strong>中级心理治疗师</strong><span>专业技术职称</span></div>
+          <div class="fact"><strong>SFBT · MIED</strong><span>两门主讲课程</span></div>
+          <div class="fact"><strong>MIED 带领</strong><span>团体课程实务带领</span></div>
+          <div class="fact"><strong>四类学员</strong><span>学生、教师、咨询师、社会学员</span></div>
         </div>
       </div>
     </section>
 
-    <!-- 任教课程 -->
-    <section id="courses">
+    <section id="credentials">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">COURSES</div>
-          <h2>任教课程</h2>
-          <p>以下为示例课程，可替换为您的真实课程名称与简介</p>
+          <div class="eyebrow">QUALIFICATIONS &amp; TRAINING</div>
+          <h2>资质与受训</h2>
+          <p>专业资格、系统培训与持续督导，支撑课堂与团体带领的每一步</p>
         </div>
-        <!-- 修改这里：三门课程的名称与简介 -->
         <div class="grid-3">
-          <article class="card">
-            <div class="icon">📘</div>
-            <h3>课程一 · 专业基础</h3>
-            <p>介绍学科的基本概念、原理与方法，为后续专业课程打下扎实基础。</p>
-            <span class="tag">示例课程</span>
-          </article>
-          <article class="card">
-            <div class="icon">🧩</div>
-            <h3>课程二 · 实践应用</h3>
-            <p>结合真实项目与案例训练，提升动手能力与解决实际问题的本领。</p>
-            <span class="tag">示例课程</span>
-          </article>
-          <article class="card">
-            <div class="icon">💡</div>
-            <h3>课程三 · 综合提升</h3>
-            <p>围绕前沿发展与综合素养，开展专题研讨与成果展示。</p>
-            <span class="tag">示例课程</span>
-          </article>
+          <div class="card">
+            <h4><span class="dot"></span>专业资格</h4>
+            <ul>
+              <li>中级心理治疗师（卫生专业技术资格 · 心理治疗专业）</li>
+              <li>心理咨询师三级（职业资格证书）</li>
+              <li>教师资格证书</li>
+              <li>中国心理协会会员</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot"></span>心理学系统受训</h4>
+            <ul>
+              <li><b>青少年焦点解决短程治疗系统课：</b>课程证书（70 学时）</li>
+              <li><b>MIED 情绪困扰的正念干预：</b>一阶、二阶、三阶培训结业</li>
+              <li>团体沙盘游戏引导师</li>
+              <li>心理危机干预培训</li>
+              <li>心理伦理相关培训证明</li>
+              <li>积极品格培训 · 樊富珉专题培训（2025 年 3 月）</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot"></span>督导与教学研修</h4>
+            <ul>
+              <li>中国心理学会接受督导证明（2024）</li>
+              <li>督导培训（2024）与督导证明（2024、2026）</li>
+              <li>教师素质提高计划结业（160 学时，优秀证书）</li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 教学动态 -->
-    <section id="news" class="about">
+    <section id="sfbt">
       <div class="container">
         <div class="section-head">
-          <div class="eyebrow">NEWS</div>
-          <h2>教学动态</h2>
-          <p>课程通知、资料更新与重要日程都会在这里发布</p>
+          <div class="eyebrow">COURSE 01 · SFBT</div>
+          <h2>焦点解决短期治疗</h2>
+          <p>Solution-Focused Brief Therapy · 主讲课程</p>
         </div>
-        <!-- 修改这里：通知与日期 -->
-        <ul class="news">
-          <li><time>2027-01</time><span>欢迎访问新版个人教学主页，课程资料将陆续整理上线。</span></li>
-          <li><time>示例日期</time><span>可在此发布课程安排、作业说明或答疑时间。</span></li>
-          <li><time>示例日期</time><span>可在此分享教学成果、竞赛信息或学习资源链接。</span></li>
-        </ul>
+        <div class="course-banner">
+          <span class="role">主讲课程</span>
+          <h3>把注意力从「问题从哪儿来」，转向「什么时候已经在变好」</h3>
+          <p>以未来取向、资源取向为骨架，通过例外、量尺、奇迹问句与 EARS 追问，把一次偶然的例外问成可复用的解决配方，再用小步行动推动持续改变。来访者本人就是解决方案的拥有者。</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h4><span class="dot"></span>核心理念</h4>
+            <ul>
+              <li><b>未来与资源取向：</b>少追问问题起源，多关注已经有效的做法与尚存的可能性。</li>
+              <li><b>小改变带来大改变：</b>把目标拆成可观察、可完成的一小步，让改变在真实生活里累积。</li>
+              <li><b>与 CBT 互补：</b>CBT 偏重识别与调整自动思维，SFBT 偏重放大有效经验；二者在「具体行为」上汇合，按来访者当下状态灵活切换。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot"></span>核心问句与技术</h4>
+            <ul>
+              <li><b>例外问句：</b>从「什么时候没那么难受」切入，沿具体化、环境条件、能力归因、可复制性四个方向深挖。</li>
+              <li><b>奇迹问句：</b>把「希望变好」落到可观察的具体细节，形成有画面感的目标。</li>
+              <li><b>量尺问句：</b>用 0–10 分定位当下状态，再问「往前推一格会是什么样」。</li>
+              <li><b>应对问句：</b>「这么难，你是怎么撑到现在的？」看见已有的韧性与资源。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot"></span>会谈追踪与收尾</h4>
+            <ul>
+              <li><b>EARS 四步：</b>引出（Elicit）—放大（Amplify）—强化（Reinforce）—再问（Again），与量尺组合，把「变好了一点」落到可追踪的刻度上。</li>
+              <li><b>赞美 → 架桥 → 建议：</b>收尾三段式，依据来访者的动机与信心水平分层给出小任务，让会谈延伸到日常生活中。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot"></span>教学特色与适合对象</h4>
+            <ul>
+              <li><b>场景化陪练：</b>借助校园真实情境案例进行角色演练，配参考问句对照与易踩坑自检清单。</li>
+              <li><b>可带走的工具：</b>每类问句都配有可直接使用的话术与记录表，便于课后迁移到会谈与班级工作。</li>
+              <li><b>适合对象：</b>在校学生、心理教师、心理咨询师及希望学习短程聚焦方法的社会学员。</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- 联系我 -->
+    <section id="mied" class="tint">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">COURSE 02 · MIED</div>
+          <h2>情绪困扰的正念干预</h2>
+          <p>Mindfulness-Based Intervention for Emotional Distress · 主讲课程 · 带领课程</p>
+        </div>
+        <div class="course-banner">
+          <span class="role">主讲课程 · 带领课程</span>
+          <h3>与情绪共处，重新投入生活</h3>
+          <p>由北京大学刘兴华老师基于正念减压（MBSR）与情绪障碍统一方案（UP）发展而来的 8 周正念干预课程。以「情绪困扰心理菱形模型」为骨架，把正念练习落到日常可执行的动作里。</p>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h4><span class="dot"></span>理论根基与菱形模型</h4>
+            <ul>
+              <li><b>两条源流：</b>MBSR（Kabat-Zinn）的正念训练 + UP（Barlow）的情绪障碍统一方案。</li>
+              <li><b>情绪困扰心理菱形模型：</b>生活投入偏少、痛苦容纳力低、情绪性行为过度、认知僵化，四个环节相互牵动。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot"></span>四大干预策略</h4>
+            <ul>
+              <li><b>投入生活：</b>为所当为，按价值方向恢复日常活动与节奏。</li>
+              <li><b>调适痛苦容纳力：</b>练习与不适感共处，扩大可承受的窗口。</li>
+              <li><b>调适情绪性行为：</b>识别回避、反复确认等短期缓解、长期固化的惯性动作。</li>
+              <li><b>提高认知灵活性：</b>练习把想法看作想法，留出与事实之间的距离。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot"></span>核心练习与正念态度</h4>
+            <ul>
+              <li><b>正式练习：</b>正念觉察呼吸感受、身体扫描、正念伸展、正念行走、进食葡萄干、三步呼吸空间、慈心禅。</li>
+              <li><b>日常正念：</b>穿衣、刷牙、洗脸、抄写、家务，把觉察嵌进本来就在做的事。</li>
+              <li><b>七种态度：</b>不评判、接纳、信任、初学者的心、耐心、放下——重心落在觉察与允许上。</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4><span class="dot"></span>课程形式、带领实务与适合对象</h4>
+            <ul>
+              <li><b>课程形式：</b>8 周心理健康课程／团体咨询与治疗／49 天 iMIED 自助课。</li>
+              <li><b>带领环节：</b>课前访谈与风险筛查、团体契约、情绪日志、挑战性任务、行动小组与出勤证书规则。</li>
+              <li><b>适合对象：</b>在校学生、心理教师、心理咨询师，以及希望系统学习情绪自我调节的社会学员。</li>
+            </ul>
+            <p class="note">研究背景：北大刘兴华团队 2026 年随机对照试验（n=1281）显示，在「实习师资＋结构化督导」模式下，8 周数字化 MIED 对心理困扰具中等效应且人均成本更低（<i>Psychotherapy and Psychosomatics</i>，DOI: 10.1159/000553463）。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="contact">
       <div class="container">
         <div class="contact">
           <h2>欢迎联系与交流</h2>
-          <!-- 修改这里：邮箱或办公地点 -->
-          <p>邮箱：请填写您的联系邮箱 · 办公地点：请填写院系/办公室</p>
-          <a class="btn" href="mailto:example@example.com">发邮件给我 ✉</a>
+          <p>课程咨询、教学合作与学习交流，欢迎写信给我</p>
+          <!-- 修改这里：公开的联系邮箱 -->
+          <div class="email">1305400113@qq.com</div>
+          <a class="btn" href="mailto:1305400113@qq.com">发邮件给我 ✉</a>
         </div>
       </div>
     </section>
